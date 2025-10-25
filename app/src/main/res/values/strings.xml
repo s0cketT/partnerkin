@@ -1,0 +1,54 @@
+<resources>
+    <string name="app_name">Testovoe</string>
+    <string name="top_bar_name">Конференции</string>
+    <string name="error_api">Нет данных</string>
+    <string name="card_location">%s, %s</string>
+    <string name="online">Онлайн</string>
+    <string name="month_date">%s, %s</string>
+    <string name="canceled">Отмена</string>
+    <string name="error_no_internet">Нет интернета</string>
+
+    <string name="registration">Регистрация</string>
+    <string name="conference">Конференция</string>
+    <string name="related_events">Связанные события</string>
+    <string name="about_event_title">О событии</string>
+    <string name="about_event_text">EDCON 2024 представляет собой событие, которое объединяет спикеров высшего уровня и предлагает релевантный контент для участников. Это не просто конференция — это возможность погрузиться в мир Ethereum и встретиться с представителями лучшего сообщества в этой сфере.</string>
+    <string name="key_features_title">Ключевые возможности, которые предоставляет EDCON 2024:</string>
+    <string name="key_features_text">• программа, нацеленная на удовлетворение ваших потребностей и интересов;\n• лучшие спикеры — знания и опыт экспертов помогут погрузиться глубже;\n• глобальная аудитория — взаимодействие с участниками мероприятия;\n• общественные мероприятия — участие в демонстрационном дне и мастер-классах.</string>
+    <string name="audience_title">Кому будет полезна EDCON 2024:</string>
+    <string name="audience_text">• разработчики и программисты, интересующиеся технологиями;\n• предприниматели, исследующие возможности в своей области;\n• инвесторы, ищущие новые перспективы в индустрии;\n• активисты, стремящиеся к развитию профессионального сообщества.</string>
+    <string name="invitation_text">Приглашаем вас присоединиться к EDCON 2024 и стать частью коллективного стремления реализовать потенциал Ethereum!</string>
+    <string name="new_tag">New</string>
+    <string name="right_arrow">›</string>
+    <string name="date_info">%s %s %s, %s дня</string>
+
+    <string name="january_short">Янв</string>
+    <string name="february_short">Фев</string>
+    <string name="march_short">Мар</string>
+    <string name="april_short">Апр</string>
+    <string name="may_short">Май</string>
+    <string name="june_short">Июн</string>
+    <string name="july_short">Июл</string>
+    <string name="august_short">Авг</string>
+    <string name="september_short">Сен</string>
+    <string name="october_short">Окт</string>
+    <string name="november_short">Ноя</string>
+    <string name="december_short">Дек</string>
+    <string name="unknown_month">---</string>
+
+    <string name="january">Январь</string>
+    <string name="february">Февраль</string>
+    <string name="march">Март</string>
+    <string name="april">Апрель</string>
+    <string name="may">Май</string>
+    <string name="june">Июнь</string>
+    <string name="july">Июль</string>
+    <string name="august">Август</string>
+    <string name="september">Сентябрь</string>
+    <string name="october">Октябрь</string>
+    <string name="november">Ноябрь</string>
+    <string name="december">Декабрь</string>
+
+
+
+</resources>
